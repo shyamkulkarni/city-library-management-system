@@ -1,0 +1,98 @@
+==================================================
+   CITY LIBRARY MANAGEMENT SYSTEM
+==================================================
+
+>> Adding books...
+Added: BK001 - 'The God of Small Things' by Arundhati Roy (Fiction)
+Added: BK002 - 'Train to Pakistan' by Khushwant Singh (Historical Fiction)
+Added: BK003 - 'The White Tiger' by Aravind Adiga (Fiction)
+Added: BK004 - 'Wings of Fire' by APJ Abdul Kalam (Autobiography)
+Added: BK005 - '2 States' by Chetan Bhagat (Romance)
+
+>> Registering members...
+Registered: M001 - Aarav Sharma, age 22
+Registered: M002 - Priya Patel, age 28
+Registered: M003 - Rohan Gupta, age 35
+Registered: M004 - Sneha Iyer, age 24
+
+---------------------------------------------------------------------------
+ID      Title                        Author                 Genre         Status
+---------------------------------------------------------------------------
+BK001   The God of Small Things      Arundhati Roy          Fiction       Available
+BK002   Train to Pakistan            Khushwant Singh        Historical Fiction Available
+BK003   The White Tiger              Aravind Adiga          Fiction       Available
+BK004   Wings of Fire                APJ Abdul Kalam        Autobiography Available
+BK005   2 States                     Chetan Bhagat          Romance       Available
+
+------------------------------------------------------------
+ID      Name                 Age   Phone          #Books
+------------------------------------------------------------
+M001    Aarav Sharma         22    9876543210     0
+M002    Priya Patel          28    8765432109     0
+M003    Rohan Gupta          35    7654321098     0
+M004    Sneha Iyer           24    6543210987     0
+
+>> Issuing books...
+  -> Issued 'The God of Small Things' to Aarav Sharma
+  -> Issued 'Wings of Fire' to Aarav Sharma
+  -> Issued 'The White Tiger' to Priya Patel
+  -> Issued '2 States' to Rohan Gupta
+  -> Issued 'Train to Pakistan' to Sneha Iyer
+
+>> Trying to issue an already-issued book...
+!! 'The God of Small Things' is already issued
+
+>> Trying invalid member...
+!! Member M099 not found
+
+>> Returning a book...
+  <- Returned 'The God of Small Things' from Aarav Sharma
+
+>> Trying to return a book not borrowed by this person...
+!! Rohan Gupta doesn't have 'The White Tiger'
+
+---------------------------------------------------------------------------
+ID      Title                        Author                 Genre         Status
+---------------------------------------------------------------------------
+BK001   The God of Small Things      Arundhati Roy          Fiction       Available
+BK002   Train to Pakistan            Khushwant Singh        Historical Fiction Issued
+BK003   The White Tiger              Aravind Adiga          Fiction       Issued
+BK004   Wings of Fire                APJ Abdul Kalam        Autobiography Issued
+BK005   2 States                     Chetan Bhagat          Romance       Issued
+
+>> Searching by title 'the'...
+
+Results for title 'the':
+  BK001 | The God of Small Things | Arundhati Roy | Available
+  BK003 | The White Tiger | Aravind Adiga | Issued
+
+>> Searching by author 'kalam'...
+
+Results for author 'kalam':
+  BK004 | Wings of Fire | APJ Abdul Kalam | Issued
+
+Available in 'fiction':
+  BK001 - The God of Small Things by Arundhati Roy
+
+Available in 'romance':
+  (none)
+
+Members with books:
+  M001 Aarav Sharma: Wings of Fire
+  M002 Priya Patel: The White Tiger
+  M003 Rohan Gupta: 2 States
+  M004 Sneha Iyer: Train to Pakistan
+
+Most popular genre: Fiction (2 issues)
+  Fiction: 2
+  Autobiography: 1
+  Romance: 1
+  Historical Fiction: 1
+
+========================================
+ Library Summary
+========================================
+ Books: 5 (Available: 1, Issued: 4)
+ Members: 4
+ Transactions: 6
+========================================
